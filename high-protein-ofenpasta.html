@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>High-Protein-Ofenpasta</title>
+<meta name="claude:search" content="Ofenpasta mit Ricotta, Cherrytomaten, Zucchini und proteinreichen Fusilli.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f5f3ef;--surface:#fff;--fg:#231a17;--muted:#6a5d57;--line:#ddd6d0;--accent:#b3261e;--done:#2f6b4a;--chip:#efe9e3;--fd:"Fraunces",Georgia,serif;--fb:"Inter",system-ui,-apple-system,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#181210;--surface:#221a17;--fg:#f1e9e4;--muted:#b3a39b;--line:#3a2e29;--accent:#ef7d6f;--done:#6fc496;--chip:#2d221e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#181210;--surface:#221a17;--fg:#f1e9e4;--muted:#b3a39b;--line:#3a2e29;--accent:#ef7d6f;--done:#6fc496;--chip:#2d221e;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--fb);font-size:16px;line-height:1.55;padding-block:24px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+main{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+header{display:flex;flex-direction:column;gap:8px}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-family:var(--fd);font-weight:700;font-size:clamp(2rem,8vw,2.75rem);line-height:1.05;margin:0;text-wrap:balance}
+.meta{color:var(--muted);font-size:14px;margin:0}
+.hero{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:10px;display:flex;flex-direction:column;gap:6px}
+.bar-row{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--muted)}
+.bar-row strong{color:var(--fg);font-variant-numeric:tabular-nums}
+.track{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.fill{height:100%;width:0;background:var(--done);transition:width .25s ease}
+.reset{font:inherit;font-size:13px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+details.all{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+details.all summary{cursor:pointer;font-weight:600}
+details.all h3{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px}
+details.all ul{list-style:none;margin:0;padding:0}
+details.all li{display:flex;gap:12px;padding:3px 0;border-bottom:1px dashed var(--line)}
+details.all li:last-child{border-bottom:0}
+.amt{flex:0 0 76px;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 12px}
+.step.done{background:transparent}
+input[type=checkbox]{margin:0;accent-color:var(--done);cursor:pointer;flex:none}
+input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.sc{width:26px;height:26px}
+.head{cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.phase{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.title{font-family:var(--fd);font-weight:600;font-size:1.2rem;line-height:1.2}
+.body{grid-column:2;display:flex;flex-direction:column;gap:10px;min-width:0}
+.body p{margin:0}
+.zut{list-style:none;margin:0;padding:4px 10px;background:var(--chip);border-radius:8px;gap:0}
+.zut label{display:flex;gap:10px;align-items:center;min-height:36px;padding-block:4px;cursor:pointer}
+.zut input{width:20px;height:20px}
+.zut .nm{min-width:0}
+.zut input:checked~span{text-decoration:line-through;color:var(--muted)}
+.note{font-size:14px;color:var(--muted)}
+.step.done .title,.step.done .body p{text-decoration:line-through;color:var(--muted)}
+.step.done .zut{opacity:.55}
+.finish{text-align:center;padding:14px;border:1px dashed var(--done);border-radius:10px;color:var(--done);font-weight:600}
+@media (prefers-reduced-motion:reduce){.fill{transition:none}}
+.back{color:var(--muted);font-size:14px;text-decoration:none;align-self:flex-start}
+</style>
+<style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
+</head>
+<body>
+<main>
+<a class="back" href="index.html">← Alle Rezepte</a>
+<header>
+<span class="kicker">Aus dem Ofen</span>
+<h1>Cremige High-Protein-Ofenpasta mit Ricotta</h1>
+<p class="meta">Backen 25–30 Min. · 200 °C Heissluft</p>
+</header>
+<img class="hero" src="data:image/jpeg;base64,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" alt="High-Protein-Ofenpasta">
+<div class="bar">
+<div class="bar-row"><span><strong id="count">0 / 6</strong> Schritte erledigt</span><button class="reset" id="reset" type="button">Zurücksetzen</button></div>
+<div class="track"><div class="fill" id="fill"></div></div>
+</div>
+<details class="all">
+<summary>Alle Zutaten auf einen Blick</summary>
+<h3>Sauce</h3>
+<ul>
+<li><span class="amt">1 Stück</span><span>Zucchini</span></li>
+<li><span class="amt">500 g</span><span>Cherrytomaten</span></li>
+<li><span class="amt">250 g</span><span>Ricotta</span></li>
+<li><span class="amt">1</span><span>Knoblauchzehe</span></li>
+<li><span class="amt">2 EL</span><span>Olivenöl</span></li>
+<li><span class="amt">½ TL</span><span>Salz</span></li>
+<li><span class="amt">–</span><span>Pfeffer</span></li>
+</ul>
+<h3>Pasta</h3>
+<ul>
+<li><span class="amt">400 g</span><span>Barilla Fusilli Protein+</span></li>
+<li><span class="amt">–</span><span>Salz fürs Kochwasser</span></li>
+</ul>
+<h3>Optional</h3>
+<ul>
+<li><span class="amt">–</span><span>Zitronenabrieb</span></li>
+<li><span class="amt">–</span><span>Chiliflocken</span></li>
+<li><span class="amt">–</span><span>Babyspinat</span></li>
+</ul>
+<p class="note">Die Quelle nennt keine Portionenzahl und keine Pfeffermenge.</p>
+</details>
+<ol id="steps"></ol>
+<p class="note">Quelle: Instagram, anaundnina</p>
+<div class="finish" id="finish" hidden>Fertig. Guten Appetit.</div>
+</main>
+<script>
+var STEPS=[
+{
+"phase": "Vorbereiten",
+"title": "Gemüse in die Form",
+"zut": [
+[
+"1 Stück",
+"Zucchini"
+],
+[
+"500 g",
+"Cherrytomaten"
+],
+[
+"250 g",
+"Ricotta"
+]
+],
+"text": "Ofen auf 200 °C Heissluft vorheizen. Zucchini fein schneiden oder hobeln, mit den Tomaten in eine Gratinform geben. Ricotta in die Mitte setzen."
+},
+{
+"phase": "Vorbereiten",
+"title": "Würzen",
+"zut": [
+[
+"1",
+"Knoblauchzehe"
+],
+[
+"2 EL",
+"Olivenöl"
+],
+[
+"½ TL",
+"Salz"
+],
+[
+"",
+"Pfeffer"
+]
+],
+"text": "Knoblauch in feine Scheiben schneiden und mit Öl, Salz und Pfeffer über der Form verteilen."
+},
+{
+"phase": "Ofen",
+"title": "Backen",
+"zut": [],
+"text": "25–30 Minuten backen."
+},
+{
+"phase": "Ofen",
+"title": "Sauce verrühren",
+"zut": [],
+"text": "Form herausnehmen und alles mit einer Gabel gut verrühren."
+},
+{
+"phase": "Pasta",
+"title": "Fusilli kochen",
+"zut": [
+[
+"400 g",
+"Barilla Fusilli Protein+"
+],
+[
+"",
+"Salz"
+]
+],
+"text": "In gesalzenem Wasser 12 Minuten kochen.",
+"note": "Am besten so planen, dass die Pasta gleichzeitig mit dem Gemüse fertig ist (eigene Ergänzung)."
+},
+{
+"phase": "Fertig",
+"title": "Mischen",
+"zut": [
+[
+"",
+"Zitronenabrieb, Chiliflocken, Babyspinat (optional)"
+]
+],
+"text": "Fusilli mit der Ricottasauce mischen. Nach Belieben mit den Extras verfeinern."
+}
+];
+var KEY="high-protein-ofenpasta-v1",state={};
+try{state=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){state={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+var list=document.getElementById("steps");
+STEPS.forEach(function(s,i){
+var li=document.createElement("li");li.className="step";li.id="s"+i;
+var zut=s.zut.length?'<ul class="zut">'+s.zut.map(function(z,j){return '<li><label><input type="checkbox" id="z'+i+'-'+j+'" data-k="'+i+'-'+j+'"><span class="amt">'+(z[0]||"–")+'</span><span class="nm">'+z[1]+'</span></label></li>'}).join("")+'</ul>':"";
+li.innerHTML='<input type="checkbox" class="sc" id="c'+i+'" data-k="'+i+'"><label class="head" for="c'+i+'"><span class="phase">Schritt '+(i+1)+' · '+s.phase+'</span><span class="title">'+s.title+'</span></label><div class="body">'+zut+'<p>'+s.text+'</p>'+(s.note?'<p class="note">'+s.note+'</p>':'')+'</div>';
+list.appendChild(li)});
+var boxes=list.querySelectorAll("input");
+function render(){var n=0;STEPS.forEach(function(s,i){var d=!!state[i];if(d)n++;document.getElementById("s"+i).classList.toggle("done",d)});
+document.getElementById("count").textContent=n+" / "+STEPS.length;
+document.getElementById("fill").style.width=(n/STEPS.length*100)+"%";
+document.getElementById("finish").hidden=n!==STEPS.length}
+boxes.forEach(function(cb){cb.checked=!!state[cb.dataset.k];cb.addEventListener("change",function(){state[cb.dataset.k]=cb.checked;save();render()})});
+document.getElementById("reset").addEventListener("click",function(){state={};save();boxes.forEach(function(cb){cb.checked=false});render()});
+render();
+</script>
+</body>
+</html>
